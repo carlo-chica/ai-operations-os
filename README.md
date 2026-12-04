@@ -22,6 +22,9 @@ flowchart TD
 - [Approval workflow](approval-workflow.md): roles, required evidence and exception handling.
 - [Example decision](example-decision.json): fictional decision record held pending approval.
 
-A separate Workflow Automation Lab is planned for runnable validation. This repository is a conceptual demonstration, not an autonomous production agent or security boundary.
+This repository is a conceptual demonstration, not an autonomous production agent or security boundary.
 
 Built as an AI-assisted operations leadership portfolio demonstration by Carlo Chica.
+
+## Business architecture
+[Operating system architecture](operating-system-architecture.md) adapts personal Notion operations designs. The AI approval layer is a supplemental conceptual demonstration. The separate [workflow automation lab](https://github.com/carlo-chica/workflow-automation-lab) contains an offline rule-based prototype.
