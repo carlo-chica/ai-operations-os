@@ -28,3 +28,6 @@ Built as an AI-assisted operations leadership portfolio demonstration by Carlo C
 
 ## Business architecture
 [Operating system architecture](operating-system-architecture.md) adapts personal Notion operations designs. The AI approval layer is a supplemental conceptual demonstration. The separate [workflow automation lab](https://github.com/carlo-chica/workflow-automation-lab) contains an offline rule-based prototype.
+
+## Additional authored portfolio framework
+[execution recovery protocol](execution-recovery-protocol.md) is an anonymized reconstruction of a user-authored, AI-assisted controlled-pilot design.
